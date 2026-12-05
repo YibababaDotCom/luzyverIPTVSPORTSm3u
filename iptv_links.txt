@@ -1,1 +1,2 @@
-
+Canal+ Sport 3 FHD PL,https://yibababa.com/player/tcplayer/?url=https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f415/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNDE1OjE3OTY0ODEwMDg3OTM6Y2RubGl2ZXR2LnR2OjQ3YzBjYTk1YzQyNGYyNjkuN2I1MmM2OGVjNWE5N2MxYmU2YWM4NDUzZmI2N2Y1YzhmYmRhZTQ3YmFlM2Y4MGZhNDYzZTIzMDdjODI1ZjM4Zg
+Canal+ Sport FHD PL,https://yibababa.com/player/tcplayer/?url=https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f413/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNDEzOjE3OTY0ODEwMDg3NTg6Y2RubGl2ZXR2LnR2OmVmOWExNjBmZGU0MDNkOGYuZjVhNjZmNWQwMTI3ZjAwMGVlY2Y0YmM0ZDY4YzNiZjY2MzgyZDViYzUzOTFhYTA2ZmUzYWU1MzUwY2YwZTYwOQ
